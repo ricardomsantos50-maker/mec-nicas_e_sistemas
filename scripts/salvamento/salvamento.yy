@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"salvamento",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"salvamento",
+  "parent":{
+    "name":"Sistema_de_save_NoNe",
+    "path":"folders/Sistema_de_save_NoNe.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
